@@ -1,0 +1,9 @@
+settings:
+  prefix: "&6[全服日记]&r "
+  write-cooldown-seconds: 120
+  max-message-length: 50
+  entries-per-page: 8
+
+book:
+  title: "全服日记"
+  max-pages-per-book: 49

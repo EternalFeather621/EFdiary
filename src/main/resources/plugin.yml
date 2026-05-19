@@ -1,0 +1,15 @@
+name: EFDiary
+main: com.eternalfeather.efdiary.Main
+version: 1.0.0
+author: EternalFeather
+description: A global diary plugin for Paper 1.8.8
+
+commands:
+  efdiary:
+    description: 全服日记主命令
+    usage: /efdiary help
+
+permissions:
+  efdiary.admin:
+    description: 允许管理全服日记
+    default: op
